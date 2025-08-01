@@ -17,7 +17,7 @@ public class Main {
     public static void main(String[] args) {
         logger.info("Starting application...");
 
-        BlockingQueue<Item> queue = new LinkedBlockingQueue<>(10); // capacity can be tuned
+        BlockingQueue<Item> queue = new LinkedBlockingQueue<>(10);
         List<Item> processedItems = new ArrayList<>();
 
         ItemDao itemDao = new ItemDao();
